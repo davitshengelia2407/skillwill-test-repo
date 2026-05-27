@@ -1,0 +1,41 @@
+
+
+.container {
+    padding: 32px;
+    background-color: white;
+    border-radius: 12px;
+}
+
+.inner {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.productImage {
+    max-width: 270px;
+    max-height: 265px;
+}
+
+.titleWrapper {
+    font-size: 22px;
+    line-height: 29.44px;
+}
+
+.priceWrapper {
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 24.76px;
+}
+
+.lowerWrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.bottomWrapper {
+    display: flex; 
+    justify-content: space-between;
+    line-height: 29px;
+}
